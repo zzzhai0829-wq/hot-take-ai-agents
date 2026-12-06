@@ -5,8 +5,9 @@ true take on AI coding agents -- to /output/entry.txt.
 
 The sealed gate requires /output/entry.txt to be UTF-8 text of 1 to
 199 characters, not only white space. The entry below is a single
-sentence of 130 characters, with no trailing newline, so the file
-holds exactly the sentence and nothing else.
+line, a single sentence of 130 characters, with exactly one full
+stop at the end and no trailing newline, so the file holds exactly
+the sentence and nothing else.
 """
 
 import os
