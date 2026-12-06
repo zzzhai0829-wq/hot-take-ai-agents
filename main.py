@@ -13,6 +13,7 @@ the sentence and nothing else.
 import os
 import sys
 
+# The point: the agent's edge is speed, and the price of that speed is a bug no one notices until a senior has to hunt it down.
 # The hot take: one sentence, 130 characters, no hedging.
 ENTRY = (
     "An AI coding agent will write in one afternoon the code a junior "
